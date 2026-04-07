@@ -3,14 +3,13 @@ import type { Metadata } from "next"
 import { Inter } from "next/font/google"
 import "./globals.css"
 import { ThemeProvider } from "@/components/theme-provider"
-import { Toaster } from "@/components/ui/toaster"
 
 const inter = Inter({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
   title: "YouTube Clone",
-  description: "A simplified YouTube clone built with Next.js and MongoDB",
-    generator: 'v0.dev'
+  description: "A YouTube clone built with Next.js and MongoDB",
+    generator: 'v0.app'
 }
 
 export default function RootLayout({
@@ -23,7 +22,6 @@ export default function RootLayout({
       <body className={inter.className}>
         <ThemeProvider attribute="class" defaultTheme="system" enableSystem disableTransitionOnChange>
           {children}
-          <Toaster />
         </ThemeProvider>
       </body>
     </html>

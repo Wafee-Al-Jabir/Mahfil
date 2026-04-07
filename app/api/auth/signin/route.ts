@@ -19,7 +19,7 @@ export async function POST(request: Request) {
       return NextResponse.json({ message: "Invalid credentials" }, { status: 400 })
     }
 
-    const token = jwt.sign({ id: user._id }, process.env.JWT_SECRET || "your_jwt_secret", {
+    const token = jwt.sign({ userId: user._id }, process.env.JWT_SECRET!, {
       expiresIn: "1h",
     })
 

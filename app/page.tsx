@@ -23,8 +23,6 @@ import {
   MessageSquare,
 } from "lucide-react"
 import { useTheme } from "next-themes"
-import { YouTubeLogoLight } from "@/components/youtube-logo-light"
-import { YouTubeLogoDark } from "@/components/youtube-logo-dark"
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet"
 import { ScrollArea } from "@/components/ui/scroll-area"
 import { Separator } from "@/components/ui/separator"
@@ -98,6 +96,25 @@ export default function HomePage() {
             <Sheet>
               <SheetTrigger asChild>
                 <Button variant="ghost" size="icon" className="lg:hidden">
+                  <Menu className="w-6 h-6" />
+                </Button>
+              </SheetTrigger>
+              <SheetContent side="left">
+                <div className="flex flex-col gap-4">
+                  {sidebarItems.map((item) => {
+                    const Icon = item.icon
+                    return (
+                      <Link key={item.label} href={item.href} className="flex items-center gap-3 hover:text-primary">
+                        <Icon className="w-5 h-5" />
+                        <span>{item.label}</span>
+                      </Link>
+                    )
+                  })}
+                </div>
+              </SheetContent>
+            </Sheet>
+            <img src="/logo-light.svg" alt="Logo" className="h-8 w-auto dark:hidden" />
+            <img src="/logo-dark.svg" alt="Logo" className="h-8 w-auto hidden dark:block" />
                   <Menu className="h-6 w-6" />
                   <span className="sr-only">Toggle navigation menu</span>
                 </Button>
