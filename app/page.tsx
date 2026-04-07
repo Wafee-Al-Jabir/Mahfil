@@ -116,37 +116,6 @@ export default function HomePage() {
             <img src="/logo-light.svg" alt="Logo" className="h-8 w-auto dark:hidden" />
             <img src="/logo-dark.svg" alt="Logo" className="h-8 w-auto hidden dark:block" />
           </div>
-                  <nav className="grid gap-1 px-4">
-                    {sidebarItems.map((item, index) => (
-                      <Link
-                        key={index}
-                        href={item.href}
-                        className="flex items-center gap-3 rounded-lg px-3 py-2 text-muted-foreground transition-all hover:text-primary"
-                        prefetch={false}
-                      >
-                        <item.icon className="h-5 w-5" />
-                        {item.label}
-                      </Link>
-                    ))}
-                  </nav>
-                  <Separator className="my-4" />
-                  <div className="px-4 text-sm font-semibold text-muted-foreground">More from YouTube</div>
-                  <nav className="grid gap-1 px-4 mt-2">
-                    {moreItems.map((item, index) => (
-                      <Link
-                        key={index}
-                        href={item.href}
-                        className="flex items-center gap-3 rounded-lg px-3 py-2 text-muted-foreground transition-all hover:text-primary"
-                        prefetch={false}
-                      >
-                        <item.icon className="h-5 w-5" />
-                        {item.label}
-                      </Link>
-                    ))}
-                  </nav>
-                </ScrollArea>
-              </SheetContent>
-            </Sheet>
             <Link href="/" className="flex items-center gap-2 font-semibold" prefetch={false}>
               <img src="/logo-light.svg" alt="Logo" className="h-6 w-auto dark:hidden" />
               <img src="/logo-dark.svg" alt="Logo" className="h-6 w-auto hidden dark:block" />
