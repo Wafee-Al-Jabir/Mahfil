@@ -115,22 +115,7 @@ export default function HomePage() {
             </Sheet>
             <img src="/logo-light.svg" alt="Logo" className="h-8 w-auto dark:hidden" />
             <img src="/logo-dark.svg" alt="Logo" className="h-8 w-auto hidden dark:block" />
-                  <Menu className="h-6 w-6" />
-                  <span className="sr-only">Toggle navigation menu</span>
-                </Button>
-              </SheetTrigger>
-              <SheetContent side="left" className="w-64 p-0">
-                <ScrollArea className="h-full py-4">
-                  <div className="px-4 pb-4">
-                    <Link href="#" className="flex items-center gap-2 font-semibold" prefetch={false}>
-                      {theme === "dark" ? (
-                        <YouTubeLogoDark className="h-6 w-auto" />
-                      ) : (
-                        <YouTubeLogoLight className="h-6 w-auto" />
-                      )}
-                      <span className="sr-only">YouTube Clone</span>
-                    </Link>
-                  </div>
+          </div>
                   <nav className="grid gap-1 px-4">
                     {sidebarItems.map((item, index) => (
                       <Link
@@ -162,12 +147,9 @@ export default function HomePage() {
                 </ScrollArea>
               </SheetContent>
             </Sheet>
-            <Link href="#" className="flex items-center gap-2 font-semibold" prefetch={false}>
-              {theme === "dark" ? (
-                <YouTubeLogoDark className="h-6 w-auto" />
-              ) : (
-                <YouTubeLogoLight className="h-6 w-auto" />
-              )}
+            <Link href="/" className="flex items-center gap-2 font-semibold" prefetch={false}>
+              <img src="/logo-light.svg" alt="Logo" className="h-6 w-auto dark:hidden" />
+              <img src="/logo-dark.svg" alt="Logo" className="h-6 w-auto hidden dark:block" />
               <span className="sr-only">YouTube Clone</span>
             </Link>
           </div>
